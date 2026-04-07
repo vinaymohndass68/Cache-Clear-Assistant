@@ -1,0 +1,5 @@
+{
+  "name": "Cache Clear Assistant",
+  "description": "A smart utility guide that helps you clear app caches on any device using AI-generated instructions, as web apps cannot directly modify system files.",
+  "requestFramePermissions": []
+}
